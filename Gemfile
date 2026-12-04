@@ -6,7 +6,7 @@ gemspec
 group :development do
   gem "rake", "~> 13.2", require: false
   gem "rubocop", "~> 1.86", require: false
-  gem "rubocop-rspec", "~> 3.9", require: false
+  gem "rubocop-rspec", "~> 3.11", require: false
 end
 
 group :test do
